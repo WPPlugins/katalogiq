@@ -1,0 +1,299 @@
+/* Katalogiq admin styles. */
+
+.katalogiq-wrap {
+	max-width: 1280px;
+}
+
+.katalogiq-panel {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 4px 20px 16px;
+	margin: 16px 0;
+	box-sizing: border-box;
+}
+
+.katalogiq-panel h2 {
+	margin-top: 16px;
+}
+
+.katalogiq-intro {
+	font-size: 14px;
+	max-width: 760px;
+}
+
+.katalogiq-muted {
+	color: #646970;
+}
+
+.katalogiq-error {
+	color: #b32d2e;
+}
+
+.katalogiq-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+}
+
+.katalogiq-disconnect {
+	margin-top: 8px;
+}
+
+.katalogiq-spinner {
+	float: none;
+	margin: 0 6px 0 0;
+}
+
+/* Product cards (review page). */
+.katalogiq-grid {
+	display: grid;
+	grid-template-columns: 1fr;
+	gap: 16px;
+}
+
+.katalogiq-card {
+	background: #fff;
+	border: 1px solid #c3c4c7;
+	border-radius: 4px;
+	padding: 12px 16px 16px;
+	min-width: 0;
+}
+
+.katalogiq-grid .katalogiq-card .katalogiq-card-message .notice,
+.katalogiq-metabox .notice {
+	margin: 0 0 12px;
+}
+
+.katalogiq-card__head {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 8px 12px;
+	margin-bottom: 12px;
+}
+
+.katalogiq-card__title {
+	margin: 0;
+	font-size: 15px;
+	flex: 1 1 auto;
+	min-width: 0;
+	overflow-wrap: anywhere;
+}
+
+.katalogiq-card__open {
+	white-space: nowrap;
+}
+
+.katalogiq-images {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+	gap: 12px;
+	margin: 0;
+	padding: 0;
+	list-style: none;
+}
+
+.katalogiq-image {
+	display: flex;
+	flex-direction: column;
+	gap: 8px;
+	margin: 0;
+	padding: 8px;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	background: #f6f7f7;
+	min-width: 0;
+}
+
+.katalogiq-image.is-approved {
+	border-color: #00a32a;
+	background: #f0f9f2;
+}
+
+.katalogiq-image.is-rejected {
+	opacity: 0.7;
+}
+
+.katalogiq-image.is-busy {
+	opacity: 0.5;
+	pointer-events: none;
+}
+
+.katalogiq-image__thumb {
+	display: block;
+	aspect-ratio: 1 / 1;
+	background: #fff repeating-conic-gradient(#f0f0f1 0 25%, #fff 0 50%) 0 0 / 16px 16px;
+	border-radius: 3px;
+	overflow: hidden;
+}
+
+.katalogiq-image__thumb img {
+	display: block;
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+}
+
+.katalogiq-image__meta {
+	display: flex;
+	flex-direction: column;
+	gap: 4px;
+	font-size: 12px;
+}
+
+.katalogiq-image__label {
+	font-weight: 600;
+	overflow-wrap: anywhere;
+}
+
+.katalogiq-badges {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 4px;
+}
+
+.katalogiq-badge {
+	display: inline-flex;
+	align-items: center;
+	gap: 2px;
+	padding: 1px 8px;
+	border-radius: 10px;
+	font-size: 11px;
+	line-height: 18px;
+	background: #dcdcde;
+	color: #1d2327;
+}
+
+.katalogiq-badge .dashicons {
+	font-size: 14px;
+	width: 14px;
+	height: 14px;
+}
+
+.katalogiq-badge--warn {
+	background: #fcf0c3;
+	color: #6e4b00;
+	font-weight: 600;
+}
+
+.katalogiq-badge--real {
+	background: #e5f0fa;
+	color: #0a4b78;
+}
+
+.katalogiq-badge--ok {
+	background: #d1f0d9;
+	color: #00450c;
+}
+
+.katalogiq-badge--no {
+	background: #facfd2;
+	color: #691c1c;
+}
+
+.katalogiq-badge--info {
+	background: #e5f0fa;
+	color: #0a4b78;
+}
+
+.katalogiq-image__actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 6px;
+	align-items: center;
+	margin-top: auto;
+}
+
+.katalogiq-reject-form {
+	display: flex;
+	flex-direction: column;
+	gap: 6px;
+}
+
+.katalogiq-reject-form[hidden] {
+	display: none;
+}
+
+.katalogiq-reject-form textarea {
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.katalogiq-reject-form .button {
+	align-self: flex-start;
+}
+
+.katalogiq-pagination {
+	display: flex;
+	align-items: center;
+	gap: 12px;
+	margin: 16px 0;
+}
+
+/* Bulk sync. */
+.katalogiq-progress progress {
+	width: 100%;
+	max-width: 480px;
+	height: 16px;
+}
+
+.katalogiq-sync-log {
+	margin: 8px 0 0;
+}
+
+/* Products list column. */
+.column-katalogiq {
+	width: 9em;
+}
+
+.katalogiq-col--none {
+	color: #646970;
+}
+
+.katalogiq-col--ok {
+	color: #00a32a;
+}
+
+.katalogiq-col--review {
+	font-weight: 600;
+}
+
+/* Meta box. */
+#katalogiq-meta-box .katalogiq-card {
+	border: 0;
+	padding: 0;
+}
+
+@media screen and (max-width: 782px) {
+	.katalogiq-panel {
+		padding: 4px 12px 12px;
+	}
+
+	.katalogiq-card {
+		padding: 12px;
+	}
+
+	.katalogiq-images {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 8px;
+	}
+
+	.katalogiq-image__actions .button {
+		flex: 1 1 auto;
+		text-align: center;
+	}
+}
+
+@media screen and (max-width: 360px) {
+	.katalogiq-images {
+		grid-template-columns: 1fr;
+	}
+}
+
+.katalogiq-legal {
+	margin-top: 16px;
+	font-size: 12px;
+	color: #646970;
+}

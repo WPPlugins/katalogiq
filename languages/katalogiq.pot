@@ -1,0 +1,573 @@
+# Copyright (C) 2026 NorthDock
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Katalogiq 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/katalogiq\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"POT-Creation-Date: 2026-11-15T16:17:01+00:00\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"X-Generator: WP-CLI 2.12.0\n"
+"X-Domain: katalogiq\n"
+
+#. Plugin Name of the plugin
+#: katalogiq.php
+#: includes/class-katalogiq-admin.php:90
+#: includes/class-katalogiq-admin.php:91
+#: includes/class-katalogiq-admin.php:313
+#: includes/class-katalogiq-admin.php:673
+#: includes/class-katalogiq-admin.php:749
+msgid "Katalogiq"
+msgstr ""
+
+#. Plugin URI of the plugin
+#: katalogiq.php
+msgid "https://katalogiq.com/"
+msgstr ""
+
+#. Description of the plugin
+#: katalogiq.php
+msgid "Connect your WooCommerce store to Katalogiq: sync products, review AI scene photos, studio shots and cut-outs, and add approved images to your product galleries."
+msgstr ""
+
+#. Author of the plugin
+#: katalogiq.php
+msgid "NorthDock"
+msgstr ""
+
+#. Author URI of the plugin
+#: katalogiq.php
+msgid "https://profiles.wordpress.org/northdock/"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:74
+#: includes/class-katalogiq-admin.php:98
+#: includes/class-katalogiq-admin.php:397
+msgid "Settings"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:98
+msgid "Katalogiq settings"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:99
+#: includes/class-katalogiq-admin.php:499
+msgid "Review images"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:99
+msgid "Review"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:100
+msgid "Sync products"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:170
+msgid "Katalogiq is disconnected: the connection was revoked or is no longer valid."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:172
+#: includes/class-katalogiq-admin.php:476
+#: assets/js/admin.js:44
+msgid "Reconnect"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:180
+msgid "Automatic sync to Katalogiq stopped: your plan quota has been reached."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:181
+msgid "Automatic sync to Katalogiq stopped: there is not enough credit."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:186
+#: includes/class-katalogiq-admin.php:473
+#: assets/js/admin.js:41
+msgid "Go to billing"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:197
+#: includes/class-katalogiq-admin.php:243
+#: includes/class-katalogiq-admin.php:275
+#: includes/class-katalogiq-ajax.php:35
+msgid "You are not allowed to do this."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:317
+msgid "Connection"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:324
+msgid "Workspace"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:330
+msgid "Credit"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:333
+msgid "Top up"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:337
+msgid "Prices"
+msgstr ""
+
+#. translators: %s: price per product, e.g. "€ 0.50".
+#: includes/class-katalogiq-admin.php:341
+#, php-format
+msgid "First photo of a product: %s"
+msgstr ""
+
+#. translators: %s: price per generated image.
+#: includes/class-katalogiq-admin.php:345
+#, php-format
+msgid "Per generated image: %s"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:352
+msgid "Awaiting review"
+msgstr ""
+
+#. translators: %d: number of products.
+#: includes/class-katalogiq-admin.php:359
+#, php-format
+msgid "%d product with images to review"
+msgid_plural "%d products with images to review"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-katalogiq-admin.php:365
+msgid "Review now"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:372
+msgid "Open Katalogiq"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:373
+msgid "Sync all products"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:378
+msgid "Disconnect"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:381
+msgid "Connect this store to your Katalogiq workspace. You will be sent to Katalogiq to log in or create an account, and then back here. No product data is sent before you connect."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:385
+#: includes/class-katalogiq-admin.php:485
+#: includes/class-katalogiq-admin.php:760
+msgid "Connect to Katalogiq"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:387
+msgid "Katalogiq is a paid service: you pay per use from prepaid credit or have a plan with a monthly quota. You can see the prices in your Katalogiq account."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:390
+msgid "Terms of service"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:392
+msgid "Privacy policy"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:402
+msgid "Automatic sync"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:406
+msgid "Sync products to Katalogiq when they are published or updated"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:408
+msgid "Changed products are queued and sent in the background a little later. On pay-as-you-go, the first photo of every new product costs the product fee."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:412
+#: includes/class-katalogiq-admin.php:415
+msgid "Approved images"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:416
+msgid "Add to the product gallery"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:417
+msgid "Replace the gallery with Katalogiq images, in slot order"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:422
+msgid "Set the first approved image as featured image when the product has none"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:425
+msgid "Images are imported into the media library once. A rejected image is taken out of the gallery but stays in the media library."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:443
+msgid "Connected to Katalogiq."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:444
+msgid "Disconnected from Katalogiq."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:445
+msgid "The connection request expired or was not started from this account. Please try again."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:446
+msgid "Connecting to Katalogiq failed. Please try again."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:485
+#: includes/class-katalogiq-admin.php:760
+msgid "This site is not connected to Katalogiq yet."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:514
+msgid "Approve the images you want in your shop. Approved images are added to the product in WordPress; rejected images are taken out again."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:516
+msgid "Nothing to review right now."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:534
+msgid "Review pages"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:536
+msgid "Previous"
+msgstr ""
+
+#. translators: %d: page number.
+#: includes/class-katalogiq-admin.php:541
+#, php-format
+msgid "Page %d"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:545
+msgid "Next"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:586
+msgid "Sync products to Katalogiq"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:613
+msgid "There are no products to sync."
+msgstr ""
+
+#. translators: %d: number of products.
+#: includes/class-katalogiq-admin.php:620
+#, php-format
+msgid "You are about to sync %d published product to Katalogiq."
+msgid_plural "You are about to sync all %d published products to Katalogiq."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of products.
+#: includes/class-katalogiq-admin.php:622
+#, php-format
+msgid "You are about to sync %d selected product to Katalogiq."
+msgid_plural "You are about to sync %d selected products to Katalogiq."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: price per product, 2: number of products, 3: total amount.
+#: includes/class-katalogiq-admin.php:634
+#, php-format
+msgid "Pay-as-you-go: the first photo of a product costs %1$s. %2$d of these products is new to Katalogiq and has a photo, so this sync can cost up to %3$s."
+msgid_plural "Pay-as-you-go: the first photo of a product costs %1$s. %2$d of these products are new to Katalogiq and have a photo, so this sync can cost up to %3$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %s: current credit.
+#: includes/class-katalogiq-admin.php:648
+#, php-format
+msgid "Your credit: %s."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:654
+msgid "Start sync"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:688
+msgid "Not synced"
+msgstr ""
+
+#. translators: %d: number of images awaiting review.
+#: includes/class-katalogiq-admin.php:697
+#, php-format
+msgid "%d to review"
+msgid_plural "%d to review"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-katalogiq-admin.php:701
+msgid "Synced"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:712
+msgid "Sync to Katalogiq"
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:764
+msgid "Save the product first, then you can sync it to Katalogiq."
+msgstr ""
+
+#: includes/class-katalogiq-admin.php:767
+msgid "Loading Katalogiq status…"
+msgstr ""
+
+#: includes/class-katalogiq-ajax.php:38
+msgid "Product not found."
+msgstr ""
+
+#: includes/class-katalogiq-ajax.php:95
+msgid "Missing data."
+msgstr ""
+
+#: includes/class-katalogiq-ajax.php:98
+msgid "Unknown decision."
+msgstr ""
+
+#: includes/class-katalogiq-ajax.php:102
+msgid "This image belongs to another product."
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-katalogiq-ajax.php:121
+#, php-format
+msgid "Approved in Katalogiq, but the image could not be added to WordPress: %s"
+msgstr ""
+
+#: includes/class-katalogiq-ajax.php:123
+msgid "Approved and added to the product."
+msgstr ""
+
+#: includes/class-katalogiq-ajax.php:125
+msgid "Rejected."
+msgstr ""
+
+#: includes/class-katalogiq-ajax.php:188
+msgid "No products selected."
+msgstr ""
+
+#: includes/class-katalogiq-ajax.php:216
+msgid "Sync stopped: there is not enough Katalogiq credit. Top up and sync the remaining products again."
+msgstr ""
+
+#: includes/class-katalogiq-ajax.php:218
+msgid "Sync stopped: your Katalogiq plan quota has been reached."
+msgstr ""
+
+#: includes/class-katalogiq-ajax.php:242
+msgid "Sync this product to Katalogiq first."
+msgstr ""
+
+#: includes/class-katalogiq-ajax.php:254
+msgid "There is nothing to generate for this product right now."
+msgstr ""
+
+#. translators: %d: number of images.
+#: includes/class-katalogiq-ajax.php:258
+#, php-format
+msgid "Generate %d image for this product?"
+msgid_plural "Generate %d images for this product?"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: number of images, 2: cost.
+#: includes/class-katalogiq-ajax.php:260
+#, php-format
+msgid "Generate %1$d image for this product? This costs %2$s."
+msgid_plural "Generate %1$d images for this product? This costs %2$s."
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: number of images.
+#: includes/class-katalogiq-ajax.php:268
+#, php-format
+msgid "Generating %d image. It will appear here for review when it is ready."
+msgid_plural "Generating %d images. They will appear here for review when they are ready."
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/class-katalogiq-api.php:105
+msgid "This site is not connected to Katalogiq."
+msgstr ""
+
+#. translators: %s: technical error message.
+#: includes/class-katalogiq-api.php:125
+#, php-format
+msgid "Could not reach Katalogiq: %s"
+msgstr ""
+
+#: includes/class-katalogiq-api.php:153
+msgid "Katalogiq is disconnected: the connection was revoked or is no longer valid. Please reconnect."
+msgstr ""
+
+#: includes/class-katalogiq-api.php:158
+msgid "Your Katalogiq credit or billing needs attention before more work can be done."
+msgstr ""
+
+#: includes/class-katalogiq-api.php:169
+msgid "Your Katalogiq plan quota has been reached."
+msgstr ""
+
+#. translators: 1: HTTP status code, 2: error message from Katalogiq.
+#: includes/class-katalogiq-api.php:180
+#, php-format
+msgid "Katalogiq returned an error (%1$d): %2$s"
+msgstr ""
+
+#. translators: %d: HTTP status code.
+#: includes/class-katalogiq-api.php:182
+#, php-format
+msgid "Katalogiq returned an error (%d)."
+msgstr ""
+
+#: includes/class-katalogiq-images.php:143
+msgid "The image has no download URL."
+msgstr ""
+
+#: includes/class-katalogiq-images.php:165
+msgid "The downloaded file is not a supported image."
+msgstr ""
+
+#: includes/class-katalogiq-plugin.php:88
+msgid "Katalogiq needs WooCommerce. Please install and activate WooCommerce to sync your products."
+msgstr ""
+
+#: includes/class-katalogiq-render.php:61
+#: includes/class-katalogiq-render.php:174
+msgid "Generating…"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:64
+#: includes/class-katalogiq-render.php:192
+msgid "Open in Katalogiq"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:64
+msgid "(opens in a new tab)"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:69
+msgid "No images yet."
+msgstr ""
+
+#: includes/class-katalogiq-render.php:112
+msgid "Real photo, cut out"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:115
+msgid "The similarity check thinks the product in this image may differ from your original photo. Check it carefully."
+msgstr ""
+
+#: includes/class-katalogiq-render.php:115
+msgid "May differ from original"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:118
+msgid "Approved, in gallery"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:118
+msgid "Approved"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:120
+msgid "Rejected"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:126
+msgid "Approve"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:129
+msgid "Reject"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:132
+msgid "Undo decision"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:137
+msgid "Reason (optional)"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:139
+msgid "Reject image"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:140
+msgid "Cancel"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:163
+msgid "Synced to Katalogiq"
+msgstr ""
+
+#. translators: %s: date and time of the last sync.
+#: includes/class-katalogiq-render.php:168
+#, php-format
+msgid "Last sync: %s"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:177
+msgid "Not synced yet"
+msgstr ""
+
+#. translators: %s: error message.
+#: includes/class-katalogiq-render.php:183
+#, php-format
+msgid "Last sync failed: %s"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:188
+msgid "Sync now"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:190
+msgid "Generate images"
+msgstr ""
+
+#: includes/class-katalogiq-render.php:213
+msgid "not enough Katalogiq credit."
+msgstr ""
+
+#: includes/class-katalogiq-render.php:216
+msgid "your Katalogiq plan quota has been reached."
+msgstr ""
+
+#: assets/js/admin.js:30
+msgid "Something went wrong. Please try again."
+msgstr ""
+
+#. translators: %s: error message.
+#: assets/js/admin.js:147
+#, js-format
+msgid "Sync failed: %s"
+msgstr ""
+
+#. translators: 1: processed, 2: total, 3: created, 4: updated, 5: unchanged, 6: failed.
+#: assets/js/admin.js:214
+#, js-format
+msgid "%1$d of %2$d processed: %3$d new, %4$d updated, %5$d unchanged, %6$d failed."
+msgstr ""
+
+#: assets/js/admin.js:228
+msgid "Done."
+msgstr ""
